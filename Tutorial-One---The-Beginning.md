@@ -1,5 +1,3 @@
-**NOTE:** This is a copied entry from an [archive](https://web.archive.org/web/20201117142017/https://github.com/ModTheGalaxy/mtgserver/wiki) of the mtgserver and was not written by me, some directions may be out of date, others may not work. Mtgserver is archived and the source code far behind that of SWGEmu's latest releases.
-
 # Tutorial Screenplay One - The Beginning
 Due to many requests for information regarding screenplays and quests, I've put together a small screenplay to show you how a simple screenplay is made and the files needed. The intention is to build on this to make a series of sample quests that can be used to produce your own screenplays and content. More detailed information is commented in the actual screenplay file. I would suggest, if you decide to follow this guide, you do the quest and try to follow the code in each of the files.
 
