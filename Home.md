@@ -4,8 +4,6 @@
 
 **FURTHER NOTE:** The unstable branch of https://github.com/Sphazz/mtgserver is NOT up to date with the last archived update of https://github.com/ModTheGalaxy/mtgserver as of 2022/06/01
 
-[Contents](https://github.com/Sphazz/Sphazz/wiki/Contents)
-
 This server is specifically for new post 14.1 content and server modifications compatible with Core3. They have been created and submitted by the SWG community. The new content is available for any server to use with just one restriction: We ask that you give full credit to the creator for their work on your server's website and not claim it as your own work. Thank you.
 
 If you wish to submit work for inclusion in this repo, please do so via the MTG Server Content page [here](https://web.archive.org/web/20201117142017/http://www.modthegalaxy.com/forums/forum-server-content). Full credit will be given for all work submitted.
