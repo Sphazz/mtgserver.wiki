@@ -78,6 +78,7 @@ tutorial_0001_han_solo_convo_template:addScreen(exit_one);
 ```
 
 ![](https://i.imgur.com/Y6whFWb.jpg)
+
 This is the basic format for any conversation, which can have as many screens as you need for the quest etc.
 
 # The Conversation Handler
